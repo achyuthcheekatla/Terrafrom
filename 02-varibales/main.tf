@@ -3,7 +3,7 @@ resource "aws_instance" "expense" {
   ami                    = var.ami
   instance_type          = var.instance_type
   vpc_security_group_ids = var.vpc_security_group_ids
-  tags = var.tags
+  tags                   = var.tags
 }
 
 resource "aws_security_group" "expense_sg" {
@@ -24,9 +24,9 @@ resource "aws_security_group" "expense_sg" {
   }
 
   tags = {
-    name = var.tags["Name"] 
+    name        = var.tags["Name"]
     environment = var.tags["Environment"]
-    terraform = var.tags["Terraform"]
-    project = var.tags["project"]
+    terraform   = var.tags["Terraform"]
+    project     = var.tags["project"]
   }
 }
