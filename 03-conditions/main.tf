@@ -1,13 +1,12 @@
 
 resource "aws_instance" "expense" {
   ami                    = "ami-0055977a6e828a4f4"
-  instance_type          = var.environment == dev ? "t3.micro" : "t3.small
+  instance_type          = var.environment == dev ? "t3.micro" : "t3.small"
   vpc_security_group_ids = [aws_security_group.expense_sg.id]
   tags = {
     Name = "expenseWorld"
   }
 }
-
 resource "aws_security_group" "expense_sg" {
   name = "expense_security_group"
 
