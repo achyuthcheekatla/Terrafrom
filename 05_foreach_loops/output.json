@@ -1,0 +1,34 @@
+{
+  "privateIp": {
+    "sensitive": false,
+    "type": [
+      "object",
+      {
+        "angular": "string",
+        "java": "string",
+        "mysql": "string"
+      }
+    ],
+    "value": {
+      "angular": "172.31.27.175",
+      "java": "172.31.23.53",
+      "mysql": "172.31.19.240"
+    }
+  },
+  "publicip": {
+    "sensitive": false,
+    "type": [
+      "object",
+      {
+        "angular": "string",
+        "java": "string",
+        "mysql": "string"
+      }
+    ],
+    "value": {
+      "angular": "13.218.147.66",
+      "java": "98.84.188.32",
+      "mysql": "3.80.223.131"
+    }
+  }
+}
