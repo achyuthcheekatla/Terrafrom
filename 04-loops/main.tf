@@ -55,3 +55,4 @@ resource "aws_security_group" "expense_sg" {
     name = "${var.project}-${var.environment}-${var.instance[count.index]}"
   }
 }
+
