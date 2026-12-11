@@ -1,0 +1,66 @@
+{
+  "records": {
+    "sensitive": false,
+    "type": [
+      "object",
+      {
+        "backend": [
+          "object",
+          {
+            "dns_name": "string",
+            "ip_address": [
+              "set",
+              "string"
+            ],
+            "ip_type": "string"
+          }
+        ],
+        "database": [
+          "object",
+          {
+            "dns_name": "string",
+            "ip_address": [
+              "set",
+              "string"
+            ],
+            "ip_type": "string"
+          }
+        ],
+        "frontend": [
+          "object",
+          {
+            "dns_name": "string",
+            "ip_address": [
+              "set",
+              "string"
+            ],
+            "ip_type": "string"
+          }
+        ]
+      }
+    ],
+    "value": {
+      "backend": {
+        "dns_name": "backend.achsam.online",
+        "ip_address": [
+          "172.31.17.73"
+        ],
+        "ip_type": "private_ip"
+      },
+      "database": {
+        "dns_name": "database.achsam.online",
+        "ip_address": [
+          "172.31.22.240"
+        ],
+        "ip_type": "private_ip"
+      },
+      "frontend": {
+        "dns_name": "frontend.achsam.online",
+        "ip_address": [
+          "54.242.129.228"
+        ],
+        "ip_type": "public_ip"
+      }
+    }
+  }
+}

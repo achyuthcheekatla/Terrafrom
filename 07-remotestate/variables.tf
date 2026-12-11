@@ -8,17 +8,17 @@ variable "instances" {
     frontend = {
       instance_type = "t3.micro"
       port_no       = 80
-      description   = "anugular"
+      description   = "frontend"
     },
     backend = {
       instance_type = "t3.small"
       port_no       = 8080
-      description   = "java"
+      description   = "backend"
     },
     database = {
       instance_type = "t3.micro"
       port_no       = 3306
-      description   = "mysql"
+      description   = "database"
     }
   }
 }
